@@ -1,0 +1,14 @@
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\bin\Debug\net10.0\Projeto.ATP.Faculdade.6.exe
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\bin\Debug\net10.0\Projeto.ATP.Faculdade.6.deps.json
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\bin\Debug\net10.0\Projeto.ATP.Faculdade.6.runtimeconfig.json
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\bin\Debug\net10.0\Projeto.ATP.Faculdade.6.dll
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\bin\Debug\net10.0\Projeto.ATP.Faculdade.6.pdb
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.AssemblyInfoInputs.cache
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.AssemblyInfo.cs
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.csproj.CoreCompileInputs.cache
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.dll
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\refint\Projeto.ATP.Faculdade.6.dll
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.pdb
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\Projeto.ATP.Faculdade.6.genruntimeconfig.cache
+C:\Users\guilh\OneDrive\Documentos\projetos\projetos Faculdade.Mais\Projeto.ATP.Faculdade.6\obj\Debug\net10.0\ref\Projeto.ATP.Faculdade.6.dll
